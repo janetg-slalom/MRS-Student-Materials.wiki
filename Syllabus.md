@@ -48,4 +48,4 @@ Familiarity with R and an R IDE such as:
 
 During class all material will be presented via Jupyter Notebooks.  Equivalent R scripts will be provided for those who wish to used a different IDE.
 
-Microsoft R Server 8.0.3 or later see "[Running R Server locally with R Client](https://github.com/janetg-slalom/MRS-Student-Materials/wiki/Running-R-Server-Locally)" for more information.
+Microsoft R Server 8.0.3 or later see "[Running R Server locally](https://github.com/janetg-slalom/MRS-Student-Materials/wiki/Running-R-Server-Locally)" for more information.
