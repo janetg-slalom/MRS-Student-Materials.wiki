@@ -1,5 +1,5 @@
 ## Install R Server locally
-You can install a local copy of R Server via SQL Server, instructions are found [here](https://msdn.microsoft.com/en-us/library/mt695941.aspx).
+You can install a local copy of R Server via SQL Server; instructions are found [here](https://msdn.microsoft.com/en-us/library/mt695941.aspx).
 
 ## R Client
 ### What is R Client?
